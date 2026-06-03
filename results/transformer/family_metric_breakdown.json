@@ -1,0 +1,31 @@
+{
+  "task": "family_guarded 101-class, transformer L=20, RANDOM split test",
+  "n_test": 1000000,
+  "overall_macro_f1": 0.7318,
+  "overall_balanced_accuracy": 0.6072,
+  "other_class_share": 0.8601,
+  "other_class_f1": 0.9672,
+  "named_families_mean_f1": 0.7295,
+  "f1_by_family_size": {
+    "<1k": {
+      "n_families": 0,
+      "mean_f1": null
+    },
+    "1k-5k": {
+      "n_families": 0,
+      "mean_f1": null
+    },
+    "5k-15k": {
+      "n_families": 72,
+      "mean_f1": 0.7366
+    },
+    ">=15k": {
+      "n_families": 28,
+      "mean_f1": 0.7112
+    }
+  },
+  "sanity_vs_all_splits_json": {
+    "macro_f1": 0.7318,
+    "balanced_accuracy": 0.6072
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "baseline": "LightGBM, 13 static + 27 order-invariant prefix-summary features, per-split train (ood=random model), 1.5M/200trees/depth8",
+  "splits": {
+    "random": {
+      "macro_f1": 0.0154,
+      "balanced_accuracy": 0.0168,
+      "named_mean_f1": 0.007,
+      "other_f1": 0.8519,
+      "n_train": 1500000,
+      "n_test": 500000
+    },
+    "bitlength": {
+      "macro_f1": 0.0069,
+      "balanced_accuracy": 0.0126,
+      "named_mean_f1": 0.0011,
+      "other_f1": 0.5909,
+      "n_train": 943718,
+      "n_test": 500000
+    },
+    "residue": {
+      "macro_f1": 0.01,
+      "balanced_accuracy": 0.0102,
+      "named_mean_f1": 0.002,
+      "other_f1": 0.8072,
+      "n_train": 1500000,
+      "n_test": 500000
+    },
+    "ood": {
+      "macro_f1": 0.0105,
+      "balanced_accuracy": 0.0134,
+      "named_mean_f1": 0.0027,
+      "other_f1": 0.7783,
+      "n_test": 57592,
+      "note": "random-trained model"
+    }
+  },
+  "reference_family_row": {
+    "static_xgboost": {
+      "random": 0.011,
+      "bitlength": 0.011,
+      "residue": 0.017,
+      "ood": 0.009
+    },
+    "lstm": {
+      "random": 0.767,
+      "bitlength": 0.76,
+      "residue": 0.626,
+      "ood": 0.304
+    },
+    "transformer": {
+      "random": 0.732,
+      "bitlength": 0.725,
+      "residue": 0.596,
+      "ood": 0.274
+    }
+  }
+}

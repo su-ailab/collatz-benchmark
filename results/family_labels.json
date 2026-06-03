@@ -1,0 +1,205 @@
+{
+  "total_n": 10000000,
+  "num_families": 5000,
+  "mean_family_size": 2000.0,
+  "median_family_size": 1006,
+  "min_family_size": 10,
+  "max_family_size": 24589,
+  "max_share_pct": 0.246,
+  "families_below_50": 1667,
+  "members_in_small_families": 19925,
+  "family_size_distribution": {
+    "10": 0,
+    "50": 1667,
+    "100": 1667,
+    "500": 1941,
+    "1000": 2495,
+    "5000": 4431,
+    "10000": 4882,
+    "50000": 5000
+  },
+  "top_20_families": [
+    {
+      "anchor": 1337,
+      "count": 24589,
+      "pct": 0.2459
+    },
+    {
+      "anchor": 8729,
+      "count": 22860,
+      "pct": 0.2286
+    },
+    {
+      "anchor": 3533,
+      "count": 22831,
+      "pct": 0.2283
+    },
+    {
+      "anchor": 961,
+      "count": 20081,
+      "pct": 0.2008
+    },
+    {
+      "anchor": 1757,
+      "count": 19760,
+      "pct": 0.1976
+    },
+    {
+      "anchor": 623,
+      "count": 19734,
+      "pct": 0.1973
+    },
+    {
+      "anchor": 463,
+      "count": 19610,
+      "pct": 0.1961
+    },
+    {
+      "anchor": 6275,
+      "count": 19407,
+      "pct": 0.1941
+    },
+    {
+      "anchor": 8533,
+      "count": 19195,
+      "pct": 0.192
+    },
+    {
+      "anchor": 8677,
+      "count": 18971,
+      "pct": 0.1897
+    },
+    {
+      "anchor": 8695,
+      "count": 18971,
+      "pct": 0.1897
+    },
+    {
+      "anchor": 835,
+      "count": 18345,
+      "pct": 0.1835
+    },
+    {
+      "anchor": 2543,
+      "count": 17624,
+      "pct": 0.1762
+    },
+    {
+      "anchor": 4555,
+      "count": 17132,
+      "pct": 0.1713
+    },
+    {
+      "anchor": 6491,
+      "count": 16994,
+      "pct": 0.1699
+    },
+    {
+      "anchor": 1529,
+      "count": 16741,
+      "pct": 0.1674
+    },
+    {
+      "anchor": 3571,
+      "count": 16640,
+      "pct": 0.1664
+    },
+    {
+      "anchor": 881,
+      "count": 16345,
+      "pct": 0.1635
+    },
+    {
+      "anchor": 7537,
+      "count": 16289,
+      "pct": 0.1629
+    },
+    {
+      "anchor": 6923,
+      "count": 15916,
+      "pct": 0.1592
+    }
+  ],
+  "bottom_20_families": [
+    {
+      "anchor": 9999,
+      "count": 10
+    },
+    {
+      "anchor": 9849,
+      "count": 10
+    },
+    {
+      "anchor": 9855,
+      "count": 10
+    },
+    {
+      "anchor": 9861,
+      "count": 10
+    },
+    {
+      "anchor": 9867,
+      "count": 10
+    },
+    {
+      "anchor": 9981,
+      "count": 10
+    },
+    {
+      "anchor": 9777,
+      "count": 10
+    },
+    {
+      "anchor": 9783,
+      "count": 10
+    },
+    {
+      "anchor": 9789,
+      "count": 10
+    },
+    {
+      "anchor": 9795,
+      "count": 10
+    },
+    {
+      "anchor": 9801,
+      "count": 10
+    },
+    {
+      "anchor": 9771,
+      "count": 10
+    },
+    {
+      "anchor": 9975,
+      "count": 10
+    },
+    {
+      "anchor": 9993,
+      "count": 10
+    },
+    {
+      "anchor": 9987,
+      "count": 10
+    },
+    {
+      "anchor": 9807,
+      "count": 10
+    },
+    {
+      "anchor": 9813,
+      "count": 10
+    },
+    {
+      "anchor": 9819,
+      "count": 10
+    },
+    {
+      "anchor": 9825,
+      "count": 10
+    },
+    {
+      "anchor": 9831,
+      "count": 10
+    }
+  ]
+}

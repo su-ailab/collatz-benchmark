@@ -1,0 +1,43 @@
+{
+  "note": "Large-OOD (24-40 bit) under canonical poly2 residualizer; consistent with residual_targets.json",
+  "decile_dist": {
+    "ST": [
+      6351,
+      4276,
+      4857,
+      5018,
+      5423,
+      5404,
+      5307,
+      5321,
+      6270,
+      9365
+    ],
+    "MA": [
+      2748,
+      2840,
+      1122,
+      4499,
+      42,
+      2307,
+      9022,
+      2390,
+      11590,
+      21032
+    ]
+  },
+  "xgboost": {
+    "stopping_time_residual_decile": 0.0329,
+    "max_altitude_log2_residual_decile": 0.2354
+  },
+  "transformer": {
+    "stopping_time_residual_decile": 0.1872,
+    "max_altitude_log2_residual_decile": 0.1067,
+    "family_guarded": 0.274
+  },
+  "lstm": {
+    "stopping_time_residual_decile": 0.1877,
+    "max_altitude_log2_residual_decile": 0.0813,
+    "family_guarded": 0.3037
+  }
+}

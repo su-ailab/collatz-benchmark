@@ -1,0 +1,107 @@
+{
+  "description": "Label-structure sensitivity (re-grouping only, no retrain). Shows how the family labeling responds to min-support and top-K; seed-range robustness is in results/family_stability.json.",
+  "N": 10000000,
+  "distinct_raw_anchors": 3334,
+  "current_config": "minsup50_top100",
+  "grid": {
+    "minsup25_top50": {
+      "min_support": 25,
+      "top_k": 50,
+      "n_named_classes": 50,
+      "n_classes_total": 51,
+      "named_coverage": 0.0812,
+      "other_share": 0.9188,
+      "named_median_size": 15326,
+      "named_largest_size": 24589,
+      "named_smallest_size": 12976
+    },
+    "minsup25_top100": {
+      "min_support": 25,
+      "top_k": 100,
+      "n_named_classes": 100,
+      "n_classes_total": 101,
+      "named_coverage": 0.14,
+      "other_share": 0.86,
+      "named_median_size": 12961,
+      "named_largest_size": 24589,
+      "named_smallest_size": 10715
+    },
+    "minsup25_top200": {
+      "min_support": 25,
+      "top_k": 200,
+      "n_named_classes": 200,
+      "n_classes_total": 201,
+      "named_coverage": 0.2328,
+      "other_share": 0.7672,
+      "named_median_size": 10702,
+      "named_largest_size": 24589,
+      "named_smallest_size": 8239
+    },
+    "minsup50_top50": {
+      "min_support": 50,
+      "top_k": 50,
+      "n_named_classes": 50,
+      "n_classes_total": 51,
+      "named_coverage": 0.0812,
+      "other_share": 0.9188,
+      "named_median_size": 15326,
+      "named_largest_size": 24589,
+      "named_smallest_size": 12976
+    },
+    "minsup50_top100": {
+      "min_support": 50,
+      "top_k": 100,
+      "n_named_classes": 100,
+      "n_classes_total": 101,
+      "named_coverage": 0.14,
+      "other_share": 0.86,
+      "named_median_size": 12961,
+      "named_largest_size": 24589,
+      "named_smallest_size": 10715
+    },
+    "minsup50_top200": {
+      "min_support": 50,
+      "top_k": 200,
+      "n_named_classes": 200,
+      "n_classes_total": 201,
+      "named_coverage": 0.2328,
+      "other_share": 0.7672,
+      "named_median_size": 10702,
+      "named_largest_size": 24589,
+      "named_smallest_size": 8239
+    },
+    "minsup100_top50": {
+      "min_support": 100,
+      "top_k": 50,
+      "n_named_classes": 50,
+      "n_classes_total": 51,
+      "named_coverage": 0.0812,
+      "other_share": 0.9188,
+      "named_median_size": 15326,
+      "named_largest_size": 24589,
+      "named_smallest_size": 12976
+    },
+    "minsup100_top100": {
+      "min_support": 100,
+      "top_k": 100,
+      "n_named_classes": 100,
+      "n_classes_total": 101,
+      "named_coverage": 0.14,
+      "other_share": 0.86,
+      "named_median_size": 12961,
+      "named_largest_size": 24589,
+      "named_smallest_size": 10715
+    },
+    "minsup100_top200": {
+      "min_support": 100,
+      "top_k": 200,
+      "n_named_classes": 200,
+      "n_classes_total": 201,
+      "named_coverage": 0.2328,
+      "other_share": 0.7672,
+      "named_median_size": 10702,
+      "named_largest_size": 24589,
+      "named_smallest_size": 8239
+    }
+  }
+}

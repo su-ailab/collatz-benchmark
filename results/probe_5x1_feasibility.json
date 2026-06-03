@@ -1,0 +1,14 @@
+{
+  "probe": "W7 feasibility: can the Collatz benchmark recipe mirror onto the 5x+1 map?",
+  "range": "n = 1..100000",
+  "method": "odd-only 5x+1 map x->(5x+1)/2^v2; cap 20000 steps or value>1e40 = non-terminating",
+  "reached_1": 982,
+  "reached_1_frac": 0.0098,
+  "nonterminating_or_diverging": 99018,
+  "nonterminating_frac": 0.9902,
+  "stopping_time_reached1_only": {"mean": 12.4, "median": 8, "max": 132},
+  "distinct_anchor_candidates": 58,
+  "numbers_assigned_anchor_frac_of_all": 0.0092,
+  "numbers_assigned_anchor_frac_of_reached1": 0.938,
+  "conclusion": "5x+1 diverges for ~99% of starting values, so stopping time / max altitude / coalescence families are undefined for almost all numbers. A full mirror of the Collatz pipeline is NOT viable; the benchmark's tractability depends on near-universal convergence. Recorded as scoping insight, not a transfer result."
+}

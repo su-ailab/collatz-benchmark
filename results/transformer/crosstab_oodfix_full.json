@@ -1,0 +1,49 @@
+{
+  "checkpoint": "checkpoints/transformer/ood_bitlength_best.pt",
+  "n": 7340032,
+  "pct_novel": 0.7969,
+  "pct_anchor_visible": 0.5445,
+  "novel_hidden": {
+    "n": 2921257,
+    "ST": 0.109,
+    "MA": 0.0299,
+    "Family": 0.3854
+  },
+  "novel_visible": {
+    "n": 2928201,
+    "ST": 0.2371,
+    "MA": 0.0149,
+    "Family": 0.8964
+  },
+  "shared_hidden": {
+    "n": 421896,
+    "ST": 0.1402,
+    "MA": 0.0356,
+    "Family": 0.6857
+  },
+  "shared_visible": {
+    "n": 1068678,
+    "ST": 0.2517,
+    "MA": 0.0321,
+    "Family": 0.9592
+  },
+  "novel_all": {
+    "n": 5849458,
+    "ST": 0.2127,
+    "MA": 0.0286,
+    "Family": 0.5734
+  },
+  "all": {
+    "n": 7340032,
+    "ST": 0.2185,
+    "MA": 0.0459,
+    "Family": 0.6316
+  },
+  "novel_hidden_family_ci": {
+    "point": 0.3854,
+    "ci95_lo": 0.3802,
+    "ci95_hi": 0.3891,
+    "n_boot": 300,
+    "boot_subsample": 300000
+  }
+}

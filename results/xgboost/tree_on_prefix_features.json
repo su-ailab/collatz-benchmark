@@ -1,0 +1,17 @@
+{
+  "task": "family_guarded 101-class, RANDOM split",
+  "baseline": "LightGBM on 13 static + 27 order-invariant prefix-summary features (1.5M train, 200 trees, depth 8)",
+  "n_train": 1500000,
+  "n_test": 500000,
+  "feature_dim": 40,
+  "macro_f1": 0.0165,
+  "balanced_accuracy": 0.019,
+  "macro_f1_excl_other": 0.0157,
+  "other_class_f1": 0.8447,
+  "named_families_mean_f1": 0.0083,
+  "reference": {
+    "static_xgboost_random": 0.0113,
+    "transformer_random": 0.7318,
+    "lstm_random": 0.767
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "split": "bitlength",
+  "residual_relabel": "train-only poly2 + train-only decile bounds",
+  "train_size": 943718,
+  "transformer": {
+    "stopping_time_residual_decile": {
+      "macro_f1": 0.2185,
+      "balanced_accuracy": 0.2373
+    },
+    "max_altitude_log2_residual_decile": {
+      "macro_f1": 0.0459,
+      "balanced_accuracy": 0.1408
+    },
+    "family_guarded": {
+      "macro_f1": 0.6316,
+      "balanced_accuracy": 0.4878
+    },
+    "n_test": 7340032
+  },
+  "lstm": {
+    "stopping_time_residual_decile": {
+      "macro_f1": 0.2003,
+      "balanced_accuracy": 0.223
+    },
+    "max_altitude_log2_residual_decile": {
+      "macro_f1": 0.0358,
+      "balanced_accuracy": 0.1336
+    },
+    "family_guarded": {
+      "macro_f1": 0.667,
+      "balanced_accuracy": 0.5156
+    },
+    "n_test": 7340032
+  }
+}

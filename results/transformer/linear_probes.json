@@ -1,0 +1,78 @@
+{
+  "mod_4": {
+    "type": "classification",
+    "n_classes": 4,
+    "macro_f1": 0.573,
+    "balanced_accuracy": 0.5773,
+    "chance_f1": 0.25
+  },
+  "mod_8": {
+    "type": "classification",
+    "n_classes": 8,
+    "macro_f1": 0.446,
+    "balanced_accuracy": 0.4528,
+    "chance_f1": 0.125
+  },
+  "mod_3": {
+    "type": "classification",
+    "n_classes": 3,
+    "macro_f1": 0.3834,
+    "balanced_accuracy": 0.3833,
+    "chance_f1": 0.3333
+  },
+  "mod_9": {
+    "type": "classification",
+    "n_classes": 9,
+    "macro_f1": 0.1293,
+    "balanced_accuracy": 0.1302,
+    "chance_f1": 0.1111
+  },
+  "trailing_zeros": {
+    "type": "classification",
+    "n_classes": 11,
+    "macro_f1": 0.2069,
+    "balanced_accuracy": 0.2201,
+    "chance_f1": 0.0909
+  },
+  "v2_3n_plus_1": {
+    "type": "classification",
+    "n_classes": 11,
+    "macro_f1": 0.3862,
+    "balanced_accuracy": 0.336,
+    "chance_f1": 0.0909
+  },
+  "hamming_weight_bin": {
+    "type": "classification",
+    "n_classes": 5,
+    "macro_f1": 0.537,
+    "balanced_accuracy": 0.5435,
+    "chance_f1": 0.2
+  },
+  "bit_length_bin": {
+    "type": "classification",
+    "n_classes": 4,
+    "macro_f1": 0.5703,
+    "balanced_accuracy": 0.5692,
+    "chance_f1": 0.25
+  },
+  "bit_length": {
+    "type": "regression",
+    "r2": 0.5198,
+    "mae": 0.9757
+  },
+  "log2_n": {
+    "type": "regression",
+    "r2": 0.516,
+    "mae": 0.9607
+  },
+  "hamming_weight": {
+    "type": "regression",
+    "r2": 0.7859,
+    "mae": 0.9643
+  },
+  "stopping_time": {
+    "type": "regression",
+    "r2": 0.7123,
+    "mae": 8.3448
+  }
+}

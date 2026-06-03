@@ -1,0 +1,109 @@
+{
+  "stopping_time_residual": {
+    "feature_importance": {
+      "bit_length": 0.049626,
+      "log\u2082(n)": 0.38817,
+      "hamming_wt": 0.026984,
+      "trailing_0s": 0.049835,
+      "longest_1s": 0.040151,
+      "mod 4": 0.018314,
+      "mod 8": 0.028527,
+      "mod 16": 0.028104,
+      "mod 32": 0.04929,
+      "mod 3": 0.000268,
+      "mod 9": 0.000709,
+      "mod 27": 0.001896,
+      "v\u2082(3n+1)": 0.014803
+    },
+    "top_5": [
+      [
+        "log\u2082(n)",
+        0.38817
+      ],
+      [
+        "trailing_0s",
+        0.049835
+      ],
+      [
+        "bit_length",
+        0.049626
+      ],
+      [
+        "mod 32",
+        0.04929
+      ],
+      [
+        "longest_1s",
+        0.040151
+      ]
+    ]
+  },
+  "max_altitude_residual": {
+    "feature_importance": {
+      "bit_length": 2.209073,
+      "log\u2082(n)": 0.854278,
+      "hamming_wt": 0.088862,
+      "trailing_0s": 1.538473,
+      "longest_1s": 0.08094,
+      "mod 4": 0.373576,
+      "mod 8": 0.46565,
+      "mod 16": 0.380697,
+      "mod 32": 0.34706,
+      "mod 3": 0.000779,
+      "mod 9": 0.000909,
+      "mod 27": 0.002043,
+      "v\u2082(3n+1)": 0.245597
+    },
+    "top_5": [
+      [
+        "bit_length",
+        2.209073
+      ],
+      [
+        "trailing_0s",
+        1.538473
+      ],
+      [
+        "log\u2082(n)",
+        0.854278
+      ],
+      [
+        "mod 8",
+        0.46565
+      ],
+      [
+        "mod 16",
+        0.380697
+      ]
+    ]
+  },
+  "interactions_max_altitude": {
+    "top_5": [
+      [
+        "bit_length",
+        "trailing_0s",
+        0.117514
+      ],
+      [
+        "log\u2082(n)",
+        "mod 8",
+        0.106161
+      ],
+      [
+        "bit_length",
+        "log\u2082(n)",
+        0.106019
+      ],
+      [
+        "bit_length",
+        "mod 8",
+        0.094483
+      ],
+      [
+        "trailing_0s",
+        "mod 16",
+        0.09265
+      ]
+    ]
+  }
+}

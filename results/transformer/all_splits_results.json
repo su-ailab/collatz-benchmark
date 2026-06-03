@@ -1,0 +1,62 @@
+{
+  "random": {
+    "stopping_time_residual_decile": {
+      "macro_f1": 0.5198,
+      "balanced_accuracy": 0.5165
+    },
+    "max_altitude_log2_residual_decile": {
+      "macro_f1": 0.5341,
+      "balanced_accuracy": 0.5447
+    },
+    "family_guarded": {
+      "macro_f1": 0.7318,
+      "balanced_accuracy": 0.6072
+    },
+    "n_test": 1000000
+  },
+  "bitlength": {
+    "stopping_time_residual_decile": {
+      "macro_f1": 0.519,
+      "balanced_accuracy": 0.5147
+    },
+    "max_altitude_log2_residual_decile": {
+      "macro_f1": 0.5323,
+      "balanced_accuracy": 0.5533
+    },
+    "family_guarded": {
+      "macro_f1": 0.7247,
+      "balanced_accuracy": 0.5985
+    },
+    "n_test": 7340032
+  },
+  "residue": {
+    "stopping_time_residual_decile": {
+      "macro_f1": 0.5142,
+      "balanced_accuracy": 0.5112
+    },
+    "max_altitude_log2_residual_decile": {
+      "macro_f1": 0.5621,
+      "balanced_accuracy": 0.7914
+    },
+    "family_guarded": {
+      "macro_f1": 0.5961,
+      "balanced_accuracy": 0.4493
+    },
+    "n_test": 2500000
+  },
+  "ood": {
+    "stopping_time_residual_decile": {
+      "macro_f1": 0.1624,
+      "balanced_accuracy": 0.1857
+    },
+    "max_altitude_log2_residual_decile": {
+      "macro_f1": 0.0916,
+      "balanced_accuracy": 0.2182
+    },
+    "family_guarded": {
+      "macro_f1": 0.274,
+      "balanced_accuracy": 0.1673
+    },
+    "n_test": 57592
+  }
+}

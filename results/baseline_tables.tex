@@ -1,0 +1,32 @@
+% Combined Baseline Results Table (Macro-F1)
+% Sources: results/bitlength_baseline.json, xgboost_train.log,
+%          results/xgboost/family_results.json, results/ood_pilot.json
+
+\begin{table}[t]
+\centering
+\caption{Baseline results (Macro-F1). BL = bit-length holdout, Res = residue holdout, OOD = pre-registered large-number sample (BL 24--40). Chance level: 0.100 for decile targets, 0.010 for family (101 classes).}
+\label{tab:baselines}
+\begin{tabular}{llcccc}
+\toprule
+Target & Model & Random & BL OOD & Res OOD & Large OOD \\
+\midrule
+% source: results/bitlength_baseline.json (stopping_time_residual_decile)
+ST Resid. & BL Only & 0.054 & 0.018 & 0.026 & ---$^\dagger$ \\
+% source: xgboost_train.log, results/ood_pilot.json (stopping_time, re-binned)
+          & XGBoost & \textbf{0.208} & \textbf{0.056} & \textbf{0.184} & \textbf{0.033} \\
+\midrule
+% source: results/bitlength_baseline.json (max_altitude_log2_residual_decile)
+MA Resid. & BL Only & 0.093 & 0.008 & 0.041 & 0.000 \\
+% source: xgboost_train.log, results/ood_pilot.json (max_altitude, re-binned)
+          & XGBoost & \textbf{0.724} & \textbf{0.216} & \textbf{0.173} & \textbf{0.617} \\
+\midrule
+% source: results/bitlength_baseline.json (family_guarded)
+Family    & BL Only & 0.000 & 0.000 & 0.000 & 0.000 \\
+% source: results/xgboost/family_results.json (top 100 + Other)
+          & XGBoost & \textbf{0.011} & \textbf{0.011} & \textbf{0.017} & \textbf{0.009} \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+{\footnotesize $^\dagger$ OOD stopping-time residuals degenerate under poly2 extrapolation; re-binned via linear fit.}
+\end{table}

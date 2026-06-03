@@ -1,0 +1,206 @@
+{
+  "same_family_fraction": 0.9,
+  "n_cases": 20,
+  "cases": [
+    {
+      "n_i": 9165120,
+      "n_j": 214810,
+      "bl_i": 24,
+      "bl_j": 18,
+      "odd_start_i": 143205,
+      "odd_start_j": 107405,
+      "same_family": true,
+      "cosine_dist": 0.005852
+    },
+    {
+      "n_i": 399314,
+      "n_j": 8518704,
+      "bl_i": 19,
+      "bl_j": 24,
+      "odd_start_i": 199657,
+      "odd_start_j": 532419,
+      "same_family": true,
+      "cosine_dist": 0.006718
+    },
+    {
+      "n_i": 117583,
+      "n_j": 7525248,
+      "bl_i": 17,
+      "bl_j": 23,
+      "odd_start_i": 117583,
+      "odd_start_j": 58791,
+      "same_family": true,
+      "cosine_dist": 0.012285
+    },
+    {
+      "n_i": 981,
+      "n_j": 305664,
+      "bl_i": 10,
+      "bl_j": 19,
+      "odd_start_i": 981,
+      "odd_start_j": 597,
+      "same_family": true,
+      "cosine_dist": 0.012536
+    },
+    {
+      "n_i": 969,
+      "n_j": 62592,
+      "bl_i": 10,
+      "bl_j": 16,
+      "odd_start_i": 969,
+      "odd_start_j": 489,
+      "same_family": true,
+      "cosine_dist": 0.013511
+    },
+    {
+      "n_i": 35712,
+      "n_j": 8880128,
+      "bl_i": 16,
+      "bl_j": 24,
+      "odd_start_i": 279,
+      "odd_start_j": 271,
+      "same_family": false,
+      "cosine_dist": 0.014436
+    },
+    {
+      "n_i": 8601600,
+      "n_j": 1158,
+      "bl_i": 24,
+      "bl_j": 11,
+      "odd_start_i": 525,
+      "odd_start_j": 579,
+      "same_family": true,
+      "cosine_dist": 0.018587
+    },
+    {
+      "n_i": 1158,
+      "n_j": 134400,
+      "bl_i": 11,
+      "bl_j": 18,
+      "odd_start_i": 579,
+      "odd_start_j": 525,
+      "same_family": true,
+      "cosine_dist": 0.018587
+    },
+    {
+      "n_i": 1276416,
+      "n_j": 35424,
+      "bl_i": 21,
+      "bl_j": 16,
+      "odd_start_i": 2493,
+      "odd_start_j": 1107,
+      "same_family": true,
+      "cosine_dist": 0.019035
+    },
+    {
+      "n_i": 155971,
+      "n_j": 9982304,
+      "bl_i": 18,
+      "bl_j": 24,
+      "odd_start_i": 155971,
+      "odd_start_j": 311947,
+      "same_family": true,
+      "cosine_dist": 0.021038
+    },
+    {
+      "n_i": 199584,
+      "n_j": 4790784,
+      "bl_i": 18,
+      "bl_j": 23,
+      "odd_start_i": 6237,
+      "odd_start_j": 9357,
+      "same_family": true,
+      "cosine_dist": 0.0218
+    },
+    {
+      "n_i": 983040,
+      "n_j": 981,
+      "bl_i": 20,
+      "bl_j": 10,
+      "odd_start_i": 15,
+      "odd_start_j": 981,
+      "same_family": true,
+      "cosine_dist": 0.021982
+    },
+    {
+      "n_i": 8601600,
+      "n_j": 305664,
+      "bl_i": 24,
+      "bl_j": 19,
+      "odd_start_i": 525,
+      "odd_start_j": 597,
+      "same_family": true,
+      "cosine_dist": 0.022635
+    },
+    {
+      "n_i": 134400,
+      "n_j": 981,
+      "bl_i": 18,
+      "bl_j": 10,
+      "odd_start_i": 525,
+      "odd_start_j": 981,
+      "same_family": true,
+      "cosine_dist": 0.026159
+    },
+    {
+      "n_i": 8601600,
+      "n_j": 981,
+      "bl_i": 24,
+      "bl_j": 10,
+      "odd_start_i": 525,
+      "odd_start_j": 981,
+      "same_family": true,
+      "cosine_dist": 0.026159
+    },
+    {
+      "n_i": 969,
+      "n_j": 512256,
+      "bl_i": 10,
+      "bl_j": 19,
+      "odd_start_i": 969,
+      "odd_start_j": 2001,
+      "same_family": true,
+      "cosine_dist": 0.02637
+    },
+    {
+      "n_i": 76704,
+      "n_j": 3159,
+      "bl_i": 17,
+      "bl_j": 12,
+      "odd_start_i": 2397,
+      "odd_start_j": 3159,
+      "same_family": true,
+      "cosine_dist": 0.028899
+    },
+    {
+      "n_i": 5244,
+      "n_j": 239232,
+      "bl_i": 13,
+      "bl_j": 18,
+      "odd_start_i": 1311,
+      "odd_start_j": 1869,
+      "same_family": true,
+      "cosine_dist": 0.029239
+    },
+    {
+      "n_i": 2460672,
+      "n_j": 30360,
+      "bl_i": 22,
+      "bl_j": 15,
+      "odd_start_i": 2403,
+      "odd_start_j": 3795,
+      "same_family": true,
+      "cosine_dist": 0.029387
+    },
+    {
+      "n_i": 18384,
+      "n_j": 8880128,
+      "bl_i": 15,
+      "bl_j": 24,
+      "odd_start_i": 1149,
+      "odd_start_j": 271,
+      "same_family": false,
+      "cosine_dist": 0.030255
+    }
+  ]
+}

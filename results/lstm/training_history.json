@@ -1,0 +1,654 @@
+{
+  "config": {
+    "prefix_length": 20,
+    "batch_size": 512,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "epochs": 30,
+    "warmup_steps": 500,
+    "max_train_samples": 1500000,
+    "max_val_samples": 100000,
+    "seed": 42,
+    "hidden_dim": 128,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "bidirectional": true,
+    "family_top_k": 100,
+    "device": "cuda"
+  },
+  "n_params": 889209,
+  "best_epoch": 29,
+  "best_avg_f1": 0.6101,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.8056,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.2493,
+          "balanced_accuracy": 0.274
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.367,
+          "balanced_accuracy": 0.3873
+        },
+        "family_guarded": {
+          "macro_f1": 0.0091,
+          "balanced_accuracy": 0.0099
+        }
+      },
+      "avg_val_f1": 0.2085,
+      "lr": 0.000299,
+      "time_s": 74.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.193,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.2994,
+          "balanced_accuracy": 0.3232
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.4431,
+          "balanced_accuracy": 0.4485
+        },
+        "family_guarded": {
+          "macro_f1": 0.0091,
+          "balanced_accuracy": 0.0099
+        }
+      },
+      "avg_val_f1": 0.2505,
+      "lr": 0.000297,
+      "time_s": 73.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 4.8195,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.3347,
+          "balanced_accuracy": 0.3446
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.4918,
+          "balanced_accuracy": 0.5036
+        },
+        "family_guarded": {
+          "macro_f1": 0.046,
+          "balanced_accuracy": 0.0314
+        }
+      },
+      "avg_val_f1": 0.2908,
+      "lr": 0.000293,
+      "time_s": 73.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.4434,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.351,
+          "balanced_accuracy": 0.3603
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.4236,
+          "balanced_accuracy": 0.441
+        },
+        "family_guarded": {
+          "macro_f1": 0.1665,
+          "balanced_accuracy": 0.108
+        }
+      },
+      "avg_val_f1": 0.3137,
+      "lr": 0.000288,
+      "time_s": 73.8
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.1587,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.3711,
+          "balanced_accuracy": 0.3781
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5039,
+          "balanced_accuracy": 0.5263
+        },
+        "family_guarded": {
+          "macro_f1": 0.2995,
+          "balanced_accuracy": 0.1966
+        }
+      },
+      "avg_val_f1": 0.3915,
+      "lr": 0.000281,
+      "time_s": 75.4
+    },
+    {
+      "epoch": 6,
+      "train_loss": 3.9359,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.3841,
+          "balanced_accuracy": 0.3875
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5025,
+          "balanced_accuracy": 0.5314
+        },
+        "family_guarded": {
+          "macro_f1": 0.3598,
+          "balanced_accuracy": 0.2392
+        }
+      },
+      "avg_val_f1": 0.4155,
+      "lr": 0.000273,
+      "time_s": 71.7
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.7561,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.408,
+          "balanced_accuracy": 0.4112
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5273,
+          "balanced_accuracy": 0.5467
+        },
+        "family_guarded": {
+          "macro_f1": 0.4683,
+          "balanced_accuracy": 0.3269
+        }
+      },
+      "avg_val_f1": 0.4679,
+      "lr": 0.000263,
+      "time_s": 72.3
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.6248,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.4207,
+          "balanced_accuracy": 0.4202
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5259,
+          "balanced_accuracy": 0.5383
+        },
+        "family_guarded": {
+          "macro_f1": 0.4512,
+          "balanced_accuracy": 0.3114
+        }
+      },
+      "avg_val_f1": 0.4659,
+      "lr": 0.000252,
+      "time_s": 77.8
+    },
+    {
+      "epoch": 9,
+      "train_loss": 3.4982,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.4348,
+          "balanced_accuracy": 0.4358
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5048,
+          "balanced_accuracy": 0.5387
+        },
+        "family_guarded": {
+          "macro_f1": 0.5782,
+          "balanced_accuracy": 0.4295
+        }
+      },
+      "avg_val_f1": 0.5059,
+      "lr": 0.00024,
+      "time_s": 77.3
+    },
+    {
+      "epoch": 10,
+      "train_loss": 3.379,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.455,
+          "balanced_accuracy": 0.4541
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5132,
+          "balanced_accuracy": 0.5333
+        },
+        "family_guarded": {
+          "macro_f1": 0.6218,
+          "balanced_accuracy": 0.472
+        }
+      },
+      "avg_val_f1": 0.53,
+      "lr": 0.000227,
+      "time_s": 71.4
+    },
+    {
+      "epoch": 11,
+      "train_loss": 3.2831,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.4664,
+          "balanced_accuracy": 0.4655
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5382,
+          "balanced_accuracy": 0.5472
+        },
+        "family_guarded": {
+          "macro_f1": 0.6354,
+          "balanced_accuracy": 0.483
+        }
+      },
+      "avg_val_f1": 0.5467,
+      "lr": 0.000213,
+      "time_s": 81.0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 3.1935,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.4723,
+          "balanced_accuracy": 0.4711
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5316,
+          "balanced_accuracy": 0.5457
+        },
+        "family_guarded": {
+          "macro_f1": 0.6629,
+          "balanced_accuracy": 0.5149
+        }
+      },
+      "avg_val_f1": 0.5556,
+      "lr": 0.000198,
+      "time_s": 77.9
+    },
+    {
+      "epoch": 13,
+      "train_loss": 3.1243,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.4838,
+          "balanced_accuracy": 0.4817
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5306,
+          "balanced_accuracy": 0.5495
+        },
+        "family_guarded": {
+          "macro_f1": 0.6708,
+          "balanced_accuracy": 0.5216
+        }
+      },
+      "avg_val_f1": 0.5617,
+      "lr": 0.000183,
+      "time_s": 74.2
+    },
+    {
+      "epoch": 14,
+      "train_loss": 3.0616,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.4817,
+          "balanced_accuracy": 0.4805
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5292,
+          "balanced_accuracy": 0.532
+        },
+        "family_guarded": {
+          "macro_f1": 0.6892,
+          "balanced_accuracy": 0.5429
+        }
+      },
+      "avg_val_f1": 0.5667,
+      "lr": 0.000167,
+      "time_s": 81.3
+    },
+    {
+      "epoch": 15,
+      "train_loss": 3.0026,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.496,
+          "balanced_accuracy": 0.494
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5265,
+          "balanced_accuracy": 0.552
+        },
+        "family_guarded": {
+          "macro_f1": 0.707,
+          "balanced_accuracy": 0.5629
+        }
+      },
+      "avg_val_f1": 0.5765,
+      "lr": 0.000151,
+      "time_s": 74.3
+    },
+    {
+      "epoch": 16,
+      "train_loss": 2.9459,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.5017,
+          "balanced_accuracy": 0.5002
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5397,
+          "balanced_accuracy": 0.5535
+        },
+        "family_guarded": {
+          "macro_f1": 0.7112,
+          "balanced_accuracy": 0.567
+        }
+      },
+      "avg_val_f1": 0.5842,
+      "lr": 0.000136,
+      "time_s": 73.4
+    },
+    {
+      "epoch": 17,
+      "train_loss": 2.8917,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.504,
+          "balanced_accuracy": 0.5021
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5424,
+          "balanced_accuracy": 0.5429
+        },
+        "family_guarded": {
+          "macro_f1": 0.7225,
+          "balanced_accuracy": 0.5835
+        }
+      },
+      "avg_val_f1": 0.5896,
+      "lr": 0.00012,
+      "time_s": 71.5
+    },
+    {
+      "epoch": 18,
+      "train_loss": 2.8451,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.5122,
+          "balanced_accuracy": 0.5102
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.53,
+          "balanced_accuracy": 0.5492
+        },
+        "family_guarded": {
+          "macro_f1": 0.7339,
+          "balanced_accuracy": 0.5962
+        }
+      },
+      "avg_val_f1": 0.592,
+      "lr": 0.000105,
+      "time_s": 74.3
+    },
+    {
+      "epoch": 19,
+      "train_loss": 2.8079,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.5155,
+          "balanced_accuracy": 0.5135
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5392,
+          "balanced_accuracy": 0.5503
+        },
+        "family_guarded": {
+          "macro_f1": 0.7381,
+          "balanced_accuracy": 0.6001
+        }
+      },
+      "avg_val_f1": 0.5976,
+      "lr": 9e-05,
+      "time_s": 81.7
+    },
+    {
+      "epoch": 20,
+      "train_loss": 2.7762,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.5192,
+          "balanced_accuracy": 0.5172
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5325,
+          "balanced_accuracy": 0.5497
+        },
+        "family_guarded": {
+          "macro_f1": 0.744,
+          "balanced_accuracy": 0.6089
+        }
+      },
+      "avg_val_f1": 0.5986,
+      "lr": 7.6e-05,
+      "time_s": 45.1
+    },
+    {
+      "epoch": 21,
+      "train_loss": 2.7532,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.5209,
+          "balanced_accuracy": 0.5188
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5358,
+          "balanced_accuracy": 0.5527
+        },
+        "family_guarded": {
+          "macro_f1": 0.7463,
+          "balanced_accuracy": 0.6085
+        }
+      },
+      "avg_val_f1": 0.601,
+      "lr": 6.2e-05,
+      "time_s": 41.0
+    },
+    {
+      "epoch": 22,
+      "train_loss": 2.7331,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.524,
+          "balanced_accuracy": 0.5215
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5379,
+          "balanced_accuracy": 0.5563
+        },
+        "family_guarded": {
+          "macro_f1": 0.7492,
+          "balanced_accuracy": 0.6124
+        }
+      },
+      "avg_val_f1": 0.6037,
+      "lr": 5e-05,
+      "time_s": 39.6
+    },
+    {
+      "epoch": 23,
+      "train_loss": 2.7161,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.526,
+          "balanced_accuracy": 0.5239
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5378,
+          "balanced_accuracy": 0.5521
+        },
+        "family_guarded": {
+          "macro_f1": 0.7546,
+          "balanced_accuracy": 0.6203
+        }
+      },
+      "avg_val_f1": 0.6061,
+      "lr": 3.9e-05,
+      "time_s": 42.8
+    },
+    {
+      "epoch": 24,
+      "train_loss": 2.7039,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.528,
+          "balanced_accuracy": 0.525
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5358,
+          "balanced_accuracy": 0.5545
+        },
+        "family_guarded": {
+          "macro_f1": 0.7583,
+          "balanced_accuracy": 0.6253
+        }
+      },
+      "avg_val_f1": 0.6074,
+      "lr": 2.9e-05,
+      "time_s": 85.4
+    },
+    {
+      "epoch": 25,
+      "train_loss": 2.6924,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.529,
+          "balanced_accuracy": 0.5259
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5363,
+          "balanced_accuracy": 0.5536
+        },
+        "family_guarded": {
+          "macro_f1": 0.7597,
+          "balanced_accuracy": 0.6264
+        }
+      },
+      "avg_val_f1": 0.6083,
+      "lr": 2e-05,
+      "time_s": 147.1
+    },
+    {
+      "epoch": 26,
+      "train_loss": 2.6845,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.5305,
+          "balanced_accuracy": 0.5278
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5388,
+          "balanced_accuracy": 0.5513
+        },
+        "family_guarded": {
+          "macro_f1": 0.7601,
+          "balanced_accuracy": 0.627
+        }
+      },
+      "avg_val_f1": 0.6098,
+      "lr": 1.3e-05,
+      "time_s": 145.5
+    },
+    {
+      "epoch": 27,
+      "train_loss": 2.6794,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.5301,
+          "balanced_accuracy": 0.527
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5364,
+          "balanced_accuracy": 0.5525
+        },
+        "family_guarded": {
+          "macro_f1": 0.7625,
+          "balanced_accuracy": 0.6297
+        }
+      },
+      "avg_val_f1": 0.6097,
+      "lr": 7e-06,
+      "time_s": 147.1
+    },
+    {
+      "epoch": 28,
+      "train_loss": 2.6748,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.531,
+          "balanced_accuracy": 0.528
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5361,
+          "balanced_accuracy": 0.5532
+        },
+        "family_guarded": {
+          "macro_f1": 0.7621,
+          "balanced_accuracy": 0.6295
+        }
+      },
+      "avg_val_f1": 0.6097,
+      "lr": 3e-06,
+      "time_s": 145.9
+    },
+    {
+      "epoch": 29,
+      "train_loss": 2.6734,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.5306,
+          "balanced_accuracy": 0.5278
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5368,
+          "balanced_accuracy": 0.5529
+        },
+        "family_guarded": {
+          "macro_f1": 0.7628,
+          "balanced_accuracy": 0.6302
+        }
+      },
+      "avg_val_f1": 0.6101,
+      "lr": 1e-06,
+      "time_s": 121.8
+    },
+    {
+      "epoch": 30,
+      "train_loss": 2.6717,
+      "val_results": {
+        "stopping_time_residual_decile": {
+          "macro_f1": 0.5305,
+          "balanced_accuracy": 0.5276
+        },
+        "max_altitude_log2_residual_decile": {
+          "macro_f1": 0.5367,
+          "balanced_accuracy": 0.5528
+        },
+        "family_guarded": {
+          "macro_f1": 0.7628,
+          "balanced_accuracy": 0.63
+        }
+      },
+      "avg_val_f1": 0.61,
+      "lr": 0.0,
+      "time_s": 67.7
+    }
+  ]
+}

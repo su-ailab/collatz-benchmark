@@ -1,0 +1,18 @@
+{
+  "stopping_time": {
+    "r2_persample_raw_vs_bitlength": 0.0202,
+    "r2_perbitlength_mean_vs_bitlength": 0.9961,
+    "bitlen_only_f1_RAW_deciles": 0.0558,
+    "bitlen_only_acc_RAW_deciles": 0.1254,
+    "bitlen_only_f1_RESIDUAL_deciles": 0.0538,
+    "bitlen_only_acc_RESIDUAL_deciles": 0.1086
+  },
+  "max_altitude_log2": {
+    "r2_persample_raw_vs_bitlength": 0.3301,
+    "r2_perbitlength_mean_vs_bitlength": 0.9981,
+    "bitlen_only_f1_RAW_deciles": 0.2736,
+    "bitlen_only_acc_RAW_deciles": 0.3227,
+    "bitlen_only_f1_RESIDUAL_deciles": 0.0932,
+    "bitlen_only_acc_RESIDUAL_deciles": 0.2162
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "note": "family BL-OOD across seeds; seed42 is in ood_retrain_bitlength.json/crosstab_oodfix_full.json",
+  "per_seed": {
+    "1": {
+      "transformer": {
+        "val_family_f1": 0.834,
+        "bl_all": 0.609,
+        "novel_hidden": 0.3597,
+        "n_novel_hidden": 2921257
+      },
+      "lstm": {
+        "val_family_f1": 0.9439,
+        "bl_all": 0.7248,
+        "novel_hidden": 0.5069,
+        "n_novel_hidden": 2921257
+      }
+    },
+    "2": {
+      "transformer": {
+        "val_family_f1": 0.8172,
+        "bl_all": 0.594,
+        "novel_hidden": 0.3473,
+        "n_novel_hidden": 2921257
+      },
+      "lstm": {
+        "val_family_f1": 0.9401,
+        "bl_all": 0.7225,
+        "novel_hidden": 0.5022,
+        "n_novel_hidden": 2921257
+      }
+    },
+    "3": {
+      "transformer": {
+        "val_family_f1": 0.6821,
+        "bl_all": 0.471,
+        "novel_hidden": 0.2386,
+        "n_novel_hidden": 2921257
+      },
+      "lstm": {
+        "val_family_f1": 0.9452,
+        "bl_all": 0.7293,
+        "novel_hidden": 0.515,
+        "n_novel_hidden": 2921257
+      }
+    },
+    "42_reference": {
+      "transformer": {
+        "bl_all": 0.632,
+        "novel_hidden": 0.385
+      },
+      "lstm": {
+        "bl_all": 0.667,
+        "novel_hidden": null
+      },
+      "source": "ood_retrain_bitlength.json + crosstab_oodfix_full.json"
+    }
+  }
+}

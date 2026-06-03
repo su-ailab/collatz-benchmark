@@ -1,0 +1,22 @@
+{
+  "20": {
+    "stopping_time_residual_decile": 0.5198,
+    "max_altitude_log2_residual_decile": 0.5341,
+    "family_guarded": 0.7318
+  },
+  "5": {
+    "stopping_time_residual_decile": 0.0949,
+    "max_altitude_log2_residual_decile": 0.2311,
+    "family_guarded": 0.0092
+  },
+  "10": {
+    "stopping_time_residual_decile": 0.1399,
+    "max_altitude_log2_residual_decile": 0.2415,
+    "family_guarded": 0.0097
+  },
+  "40": {
+    "stopping_time_residual_decile": 0.5906,
+    "max_altitude_log2_residual_decile": 0.1988,
+    "family_guarded": 0.1186
+  }
+}

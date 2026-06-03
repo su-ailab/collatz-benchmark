@@ -1,0 +1,48 @@
+{
+  "seeds": [
+    1,
+    2
+  ],
+  "note": "identical biLSTM, only readout varies; family BL-OOD",
+  "per": {
+    "1": {
+      "masked_mean": {
+        "val_f1": 0.9439,
+        "bl_ood_f1": 0.7248
+      },
+      "last": {
+        "val_f1": 0.936,
+        "bl_ood_f1": 0.715
+      },
+      "unmasked_mean": {
+        "val_f1": 0.9416,
+        "bl_ood_f1": 0.7233
+      },
+      "max": {
+        "val_f1": 0.9662,
+        "bl_ood_f1": 0.7834
+      }
+    },
+    "2": {
+      "masked_mean": {
+        "val_f1": 0.9401,
+        "bl_ood_f1": 0.7225
+      },
+      "last": {
+        "val_f1": 0.9347,
+        "bl_ood_f1": 0.7139
+      },
+      "unmasked_mean": {
+        "val_f1": 0.9411,
+        "bl_ood_f1": 0.7241
+      },
+      "max": {
+        "val_f1": 0.9645,
+        "bl_ood_f1": 0.7841
+      }
+    }
+  },
+  "reference": {
+    "masked_mean_BL": 0.711
+  }
+}

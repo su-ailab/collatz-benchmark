@@ -1,0 +1,31 @@
+{
+  "split": "bitlength_holdout_test",
+  "checkpoint": "checkpoints/transformer/ood_bitlength_best.pt",
+  "n": 7340032,
+  "pct_novel": 0.7969,
+  "pct_anchor_visible": 0.5445,
+  "novel_hidden": {
+    "n": 2921257,
+    "macro_f1": 0.3854
+  },
+  "novel_visible": {
+    "n": 2928201,
+    "macro_f1": 0.8964
+  },
+  "shared_hidden": {
+    "n": 421896,
+    "macro_f1": 0.6857
+  },
+  "shared_visible": {
+    "n": 1068678,
+    "macro_f1": 0.9592
+  },
+  "novel_all": {
+    "n": 5849458,
+    "macro_f1": 0.5734
+  },
+  "all": {
+    "n": 7340032,
+    "macro_f1": 0.6316
+  }
+}

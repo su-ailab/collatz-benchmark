@@ -1,0 +1,144 @@
+{
+  "stopping_time_regression": {
+    "linear": {
+      "degree": 1,
+      "r2": 0.020226,
+      "residual_mean": -0.0,
+      "residual_std": 23.5563,
+      "residual_min": -55.36,
+      "residual_max": 200.64,
+      "coefficients": [
+        2.272384
+      ],
+      "intercept": 0.819846
+    },
+    "poly2": {
+      "degree": 2,
+      "r2": 0.02028,
+      "residual_mean": -0.0,
+      "residual_std": 23.5557,
+      "residual_min": -55.16,
+      "residual_max": 200.84,
+      "coefficients": [
+        3.916618,
+        -0.039171
+      ],
+      "intercept": -16.277849
+    },
+    "poly3": {
+      "degree": 3,
+      "r2": 0.020328,
+      "residual_mean": 0.0,
+      "residual_std": 23.5551,
+      "residual_min": -54.99,
+      "residual_max": 201.01,
+      "coefficients": [
+        -5.59659,
+        0.45239,
+        -0.008333
+      ],
+      "intercept": 43.929442
+    }
+  },
+  "max_altitude_log2_regression": {
+    "linear": {
+      "degree": 1,
+      "r2": 0.330052,
+      "residual_mean": -0.0,
+      "residual_std": 2.0381,
+      "residual_min": -23.1,
+      "residual_max": 21.86,
+      "coefficients": [
+        0.960471
+      ],
+      "intercept": 1.053318
+    },
+    "poly2": {
+      "degree": 2,
+      "r2": 0.330591,
+      "residual_mean": -0.0,
+      "residual_std": 2.0373,
+      "residual_min": -23.04,
+      "residual_max": 21.86,
+      "coefficients": [
+        1.504156,
+        -0.012952
+      ],
+      "intercept": -4.600226
+    },
+    "poly3": {
+      "degree": 3,
+      "r2": 0.33118,
+      "residual_mean": -0.0,
+      "residual_std": 2.0364,
+      "residual_min": -22.98,
+      "residual_max": 21.84,
+      "coefficients": [
+        -1.978552,
+        0.167004,
+        -0.003051
+      ],
+      "intercept": 17.441169
+    }
+  },
+  "stopping_time_deciles": {
+    "degree": 2,
+    "boundaries": [
+      -28.1583,
+      -21.9288,
+      -15.5298,
+      -9.0827,
+      -2.0827,
+      4.614,
+      11.4702,
+      19.3034,
+      30.9173
+    ],
+    "counts": {
+      "0": 989556,
+      "1": 974771,
+      "2": 1035516,
+      "3": 943032,
+      "4": 1025026,
+      "5": 1024793,
+      "6": 1006983,
+      "7": 992654,
+      "8": 991334,
+      "9": 1016335
+    }
+  },
+  "max_altitude_log2_deciles": {
+    "degree": 2,
+    "boundaries": [
+      -2.2222,
+      -1.2222,
+      -1.0389,
+      -0.2222,
+      -0.1435,
+      -0.0389,
+      0.8565,
+      0.9611,
+      1.9611
+    ],
+    "counts": {
+      "0": 918165,
+      "1": 915764,
+      "2": 942786,
+      "3": 888657,
+      "4": 634437,
+      "5": 1246257,
+      "6": 1393501,
+      "7": 833692,
+      "8": 1114229,
+      "9": 1112512
+    }
+  },
+  "stopping_time_neutralization": {
+    "residual_bitlength_corr": 0.0,
+    "max_bitlength_bias": 12.4004
+  },
+  "max_altitude_log2_neutralization": {
+    "residual_bitlength_corr": -0.0,
+    "max_bitlength_bias": 4.109
+  }
+}

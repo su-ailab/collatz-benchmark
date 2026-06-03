@@ -1,0 +1,109 @@
+{
+  "model": "bit_length_baseline",
+  "description": "Logistic regression (or NearestCentroid for family) from bit_length alone",
+  "feature": "bit_length",
+  "targets": {
+    "stopping_time_residual_decile": {
+      "random": {
+        "macro_f1": 0.0538,
+        "balanced_accuracy": 0.1066,
+        "n_train": 8000000,
+        "n_test": 1000000,
+        "n_classes_train": 10,
+        "n_classes_test": 10
+      },
+      "bitlength": {
+        "macro_f1": 0.0182,
+        "balanced_accuracy": 0.1,
+        "n_train": 943718,
+        "n_test": 7340032,
+        "n_classes_train": 10,
+        "n_classes_test": 10
+      },
+      "residue": {
+        "macro_f1": 0.0261,
+        "balanced_accuracy": 0.1072,
+        "n_train": 6750000,
+        "n_test": 2500000,
+        "n_classes_train": 10,
+        "n_classes_test": 10
+      },
+      "ood": {
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "n_train": 8000000,
+        "n_test": 57592,
+        "n_classes_train": 10,
+        "n_classes_test": 1
+      }
+    },
+    "max_altitude_log2_residual_decile": {
+      "random": {
+        "macro_f1": 0.0932,
+        "balanced_accuracy": 0.1773,
+        "n_train": 8000000,
+        "n_test": 1000000,
+        "n_classes_train": 10,
+        "n_classes_test": 10
+      },
+      "bitlength": {
+        "macro_f1": 0.0081,
+        "balanced_accuracy": 0.1,
+        "n_train": 943718,
+        "n_test": 7340032,
+        "n_classes_train": 10,
+        "n_classes_test": 10
+      },
+      "residue": {
+        "macro_f1": 0.0409,
+        "balanced_accuracy": 0.2852,
+        "n_train": 6750000,
+        "n_test": 2500000,
+        "n_classes_train": 10,
+        "n_classes_test": 7
+      },
+      "ood": {
+        "macro_f1": 0.0,
+        "balanced_accuracy": 0.0,
+        "n_train": 8000000,
+        "n_test": 57592,
+        "n_classes_train": 10,
+        "n_classes_test": 1
+      }
+    },
+    "family_guarded": {
+      "random": {
+        "macro_f1": 0.0,
+        "balanced_accuracy": 0.0005,
+        "n_train": 8000000,
+        "n_test": 1000000,
+        "n_classes_train": 3334,
+        "n_classes_test": 3334
+      },
+      "bitlength": {
+        "macro_f1": 0.0,
+        "balanced_accuracy": 0.0003,
+        "n_train": 943718,
+        "n_test": 7340032,
+        "n_classes_train": 3334,
+        "n_classes_test": 3334
+      },
+      "residue": {
+        "macro_f1": 0.0,
+        "balanced_accuracy": 0.0006,
+        "n_train": 6750000,
+        "n_test": 2500000,
+        "n_classes_train": 3334,
+        "n_classes_test": 3334
+      },
+      "ood": {
+        "macro_f1": 0.0,
+        "balanced_accuracy": 0.0003,
+        "n_train": 8000000,
+        "n_test": 57592,
+        "n_classes_train": 3334,
+        "n_classes_test": 3288
+      }
+    }
+  }
+}

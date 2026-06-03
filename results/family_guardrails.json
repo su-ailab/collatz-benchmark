@@ -1,0 +1,19 @@
+{
+  "min_support_threshold": 50,
+  "dominance_threshold_pct": 50.0,
+  "original_families": 5000,
+  "families_merged_to_other": 1667,
+  "members_in_other": 19925,
+  "other_share_pct": 0.199,
+  "families_after_merge": 3333,
+  "total_labels": 3334,
+  "dominance_triggered": false,
+  "split_info": null,
+  "post_guardrail_max_share_pct": 0.246,
+  "final_size_stats": {
+    "min": 169,
+    "max": 24589,
+    "mean": 2994.3,
+    "median": 2068
+  }
+}

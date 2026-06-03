@@ -1,0 +1,14 @@
+{
+  "n_val": 200000,
+  "n_visible": 110994,
+  "n_hidden": 89006,
+  "pct_visible": 0.555,
+  "visible_f1": 0.9653,
+  "hidden_f1": 0.581,
+  "difference": 0.3842,
+  "bootstrap_n": 10000,
+  "ci_95_lower": 0.3774,
+  "ci_95_upper": 0.3927,
+  "bootstrap_p_value": 0.5788,
+  "ci_includes_zero": false
+}

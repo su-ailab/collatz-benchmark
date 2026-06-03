@@ -1,0 +1,44 @@
+{
+  "description": "Orbit-sharing confound analysis for bit-length holdout",
+  "test_set_size": 7340032,
+  "shared_orbit_count": 1490574,
+  "shared_orbit_fraction": 0.203,
+  "novel_orbit_count": 5849458,
+  "novel_orbit_fraction": 0.797,
+  "by_bitlength": {
+    "21": {
+      "shared_frac": 0.474,
+      "n_total": 1048576
+    },
+    "22": {
+      "shared_frac": 0.237,
+      "n_total": 2097152
+    },
+    "23": {
+      "shared_frac": 0.118,
+      "n_total": 4194304
+    }
+  },
+  "transformer_results": {
+    "shared_orbits_50k": {
+      "ST": 0.387,
+      "MA": 0.1538,
+      "Family": 0.8632
+    },
+    "novel_orbits_50k": {
+      "ST": 0.5568,
+      "MA": 0.5308,
+      "Family": 0.697
+    },
+    "combined": {
+      "ST": 0.519,
+      "MA": 0.5323,
+      "Family": 0.7247
+    }
+  },
+  "xgboost_bl_ood": {
+    "ST": 0.056,
+    "MA": 0.216,
+    "Family": 0.011
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "bitlength": {
+    "stopping_time_residual_decile": 0.0554,
+    "max_altitude_log2_residual_decile": 0.1419
+  },
+  "residue": {
+    "stopping_time_residual_decile": 0.185,
+    "max_altitude_log2_residual_decile": 0.1145
+  }
+}

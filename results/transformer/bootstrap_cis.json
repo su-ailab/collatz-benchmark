@@ -1,0 +1,29 @@
+{
+  "n_boot": 1000,
+  "test_subsample": 300000,
+  "family_random": {
+    "macro_f1": 0.731,
+    "ci95_lo": 0.7269,
+    "ci95_hi": 0.7344,
+    "n": 300000
+  },
+  "max_altitude_random": {
+    "macro_f1": 0.5344,
+    "ci95_lo": 0.5326,
+    "ci95_hi": 0.5361,
+    "n": 300000
+  },
+  "family_bl_all": {
+    "macro_f1": 0.7227,
+    "ci95_lo": 0.7189,
+    "ci95_hi": 0.726,
+    "n": 300000
+  },
+  "family_bl_novel_hidden": {
+    "macro_f1": 0.5353,
+    "ci95_lo": 0.5282,
+    "ci95_hi": 0.5406,
+    "n": 119360,
+    "note": "doubly-controlled: novel orbit AND anchor hidden"
+  }
+}

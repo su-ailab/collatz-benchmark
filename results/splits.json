@@ -1,0 +1,66 @@
+{
+  "random": {
+    "train_size": 8000000,
+    "val_size": 1000000,
+    "test_size": 1000000,
+    "train_bl_range": [
+      1,
+      24
+    ],
+    "test_bl_range": [
+      3,
+      24
+    ],
+    "train_families": 3334,
+    "test_families": 3334,
+    "shared_families": 3334,
+    "test_only_families": 0
+  },
+  "bitlength": {
+    "train_size": 943718,
+    "val_size": 104857,
+    "test_size": 7340032,
+    "train_bl_range": [
+      2,
+      20
+    ],
+    "test_bl_range": [
+      21,
+      23
+    ],
+    "train_families": 3334,
+    "test_families": 3334,
+    "shared_families": 3334,
+    "test_only_families": 0
+  },
+  "residue": {
+    "train_size": 6750000,
+    "val_size": 750000,
+    "test_size": 2500000,
+    "train_bl_range": [
+      2,
+      24
+    ],
+    "test_bl_range": [
+      2,
+      24
+    ],
+    "train_families": 3334,
+    "test_families": 3334,
+    "shared_families": 3334,
+    "test_only_families": 0
+  },
+  "large_ood": {
+    "note": "Placeholder \u2014 samples generated in Task 1.10",
+    "train_set": "same as random split",
+    "test_range": "10^7 to 10^12"
+  },
+  "seed": 42,
+  "total_n": 10000000,
+  "residue_holdout_classes": [
+    3,
+    7,
+    11,
+    15
+  ]
+}

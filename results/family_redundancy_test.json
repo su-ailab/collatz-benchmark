@@ -1,0 +1,81 @@
+{
+  "test_description": "Predict family labels from orbit summary stats alone",
+  "classifiers_used": [
+    "decision_tree (depth=20)",
+    "nearest_centroid"
+  ],
+  "threshold": 0.8,
+  "passed": true,
+  "best_accuracy_stop_alt": 0.0085,
+  "n_samples_full": 9980075,
+  "n_samples_used": 500000,
+  "n_families": 3333,
+  "tests": {
+    "stop_plus_alt": {
+      "decision_tree": {
+        "accuracy": 0.0085,
+        "macro_f1": 0.003,
+        "majority_baseline": 0.0025,
+        "train_size": 400000,
+        "test_size": 100000,
+        "n_features": 2,
+        "train_time_s": 0.2,
+        "classifier": "decision_tree"
+      },
+      "nearest_centroid": {
+        "accuracy": 0.0013,
+        "macro_f1": 0.0002,
+        "majority_baseline": 0.0025,
+        "train_size": 400000,
+        "test_size": 100000,
+        "n_features": 2,
+        "train_time_s": 1.3,
+        "classifier": "nearest_centroid"
+      }
+    },
+    "stop_plus_alt_plus_bitlen": {
+      "decision_tree": {
+        "accuracy": 0.0057,
+        "macro_f1": 0.0025,
+        "majority_baseline": 0.0025,
+        "train_size": 400000,
+        "test_size": 100000,
+        "n_features": 3,
+        "train_time_s": 0.5,
+        "classifier": "decision_tree"
+      },
+      "nearest_centroid": {
+        "accuracy": 0.0008,
+        "macro_f1": 0.0002,
+        "majority_baseline": 0.0025,
+        "train_size": 400000,
+        "test_size": 100000,
+        "n_features": 3,
+        "train_time_s": 1.3,
+        "classifier": "nearest_centroid"
+      }
+    },
+    "stop_only": {
+      "decision_tree": {
+        "accuracy": 0.005,
+        "macro_f1": 0.0002,
+        "majority_baseline": 0.0025,
+        "train_size": 400000,
+        "test_size": 100000,
+        "n_features": 1,
+        "train_time_s": 0.1,
+        "classifier": "decision_tree"
+      },
+      "nearest_centroid": {
+        "accuracy": 0.001,
+        "macro_f1": 0.0001,
+        "majority_baseline": 0.0025,
+        "train_size": 400000,
+        "test_size": 100000,
+        "n_features": 1,
+        "train_time_s": 1.2,
+        "classifier": "nearest_centroid"
+      }
+    }
+  }
+}

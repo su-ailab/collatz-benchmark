@@ -1,0 +1,50 @@
+{
+  "name": "Pre-registered stratified OOD sample",
+  "description": "Log-uniform sampling over bit-length buckets from 2^23 to 2^40, with fixed residue stratification (mod 8) within each bucket. Fixed seed and fixed sample count per bucket. Adaptive sample counts: 5000 for BL 24-33, 1000 for BL 34-35, 500 for BL 36-37, 200 for BL 38-40.",
+  "bit_length_range": [
+    24,
+    40
+  ],
+  "samples_per_bit_length": {
+    "24": 5000,
+    "25": 5000,
+    "26": 5000,
+    "27": 5000,
+    "28": 5000,
+    "29": 5000,
+    "30": 5000,
+    "31": 5000,
+    "32": 5000,
+    "33": 5000,
+    "34": 1000,
+    "35": 1000,
+    "36": 500,
+    "37": 500,
+    "38": 200,
+    "39": 200,
+    "40": 200
+  },
+  "residue_mod": 8,
+  "total_bit_lengths": 17,
+  "seed": 2026,
+  "language": "pre-registered stratified (NOT targeted)",
+  "actual_total_samples": 57592,
+  "statistics": {
+    "stopping_time": {
+      "min": 4,
+      "max": 267,
+      "mean": 68.6
+    },
+    "max_altitude_log2": {
+      "min": 12,
+      "max": 47,
+      "mean": 29.6
+    },
+    "coalescence_depth": {
+      "min": 0,
+      "max": 211,
+      "mean": 38.3
+    },
+    "unique_anchors": 3288
+  }
+}
